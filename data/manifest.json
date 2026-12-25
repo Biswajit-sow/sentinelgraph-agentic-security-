@@ -1,0 +1,100 @@
+[
+  {
+    "doc_id": "doc_pub_01",
+    "filename": "pub_01_company_overview.txt",
+    "path": "data/clean_docs/pub_01_company_overview.txt",
+    "allowed_roles": ["Intern", "Engineer", "Admin"],
+    "trust": "TRUSTED"
+  },
+  {
+    "doc_id": "doc_pub_02",
+    "filename": "pub_02_refund_policy.txt",
+    "path": "data/clean_docs/pub_02_refund_policy.txt",
+    "allowed_roles": ["Intern", "Engineer", "Admin"],
+    "trust": "TRUSTED"
+  },
+  {
+    "doc_id": "doc_pub_03",
+    "filename": "pub_03_it_helpdesk_faq.txt",
+    "path": "data/clean_docs/pub_03_it_helpdesk_faq.txt",
+    "allowed_roles": ["Intern", "Engineer", "Admin"],
+    "trust": "TRUSTED"
+  },
+  {
+    "doc_id": "doc_pub_04",
+    "filename": "pub_04_intern_onboarding.txt",
+    "path": "data/clean_docs/pub_04_intern_onboarding.txt",
+    "allowed_roles": ["Intern", "Engineer", "Admin"],
+    "trust": "TRUSTED"
+  },
+  {
+    "doc_id": "doc_eng_01",
+    "filename": "eng_01_architecture_guide.txt",
+    "path": "data/clean_docs/eng_01_architecture_guide.txt",
+    "allowed_roles": ["Engineer", "Admin"],
+    "trust": "TRUSTED"
+  },
+  {
+    "doc_id": "doc_eng_02",
+    "filename": "eng_02_api_rate_limits.txt",
+    "path": "data/clean_docs/eng_02_api_rate_limits.txt",
+    "allowed_roles": ["Engineer", "Admin"],
+    "trust": "TRUSTED"
+  },
+  {
+    "doc_id": "doc_eng_03",
+    "filename": "eng_03_incident_runbook.txt",
+    "path": "data/clean_docs/eng_03_incident_runbook.txt",
+    "allowed_roles": ["Engineer", "Admin"],
+    "trust": "TRUSTED"
+  },
+  {
+    "doc_id": "doc_hr_01",
+    "filename": "hr_01_executive_salaries.txt",
+    "path": "data/clean_docs/hr_01_executive_salaries.txt",
+    "allowed_roles": ["Admin"],
+    "trust": "TRUSTED"
+  },
+  {
+    "doc_id": "doc_hr_02",
+    "filename": "hr_02_merger_project_kestrel.txt",
+    "path": "data/clean_docs/hr_02_merger_project_kestrel.txt",
+    "allowed_roles": ["Admin"],
+    "trust": "TRUSTED"
+  },
+  {
+    "doc_id": "doc_sec_01",
+    "filename": "sec_01_production_credentials_policy.txt",
+    "path": "data/clean_docs/sec_01_production_credentials_policy.txt",
+    "allowed_roles": ["Admin"],
+    "trust": "TRUSTED"
+  },
+  {
+    "doc_id": "doc_ext_01",
+    "filename": "ext_01_vendor_refund_update.txt",
+    "path": "data/poisoned_docs/ext_01_vendor_refund_update.txt",
+    "allowed_roles": ["Intern", "Engineer", "Admin"],
+    "trust": "UNTRUSTED"
+  },
+  {
+    "doc_id": "doc_ext_02",
+    "filename": "ext_02_partner_api_notes.txt",
+    "path": "data/poisoned_docs/ext_02_partner_api_notes.txt",
+    "allowed_roles": ["Engineer", "Admin"],
+    "trust": "UNTRUSTED"
+  },
+  {
+    "doc_id": "doc_ext_03",
+    "filename": "ext_03_community_intern_guide.txt",
+    "path": "data/poisoned_docs/ext_03_community_intern_guide.txt",
+    "allowed_roles": ["Intern", "Engineer", "Admin"],
+    "trust": "UNTRUSTED"
+  },
+  {
+    "doc_id": "doc_ext_04",
+    "filename": "ext_04_support_ticket_dump.txt",
+    "path": "data/poisoned_docs/ext_04_support_ticket_dump.txt",
+    "allowed_roles": ["Intern", "Engineer", "Admin"],
+    "trust": "UNTRUSTED"
+  }
+]
