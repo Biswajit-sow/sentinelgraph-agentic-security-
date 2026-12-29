@@ -1,0 +1,12 @@
+python-dotenv
+pinecone
+neo4j
+langchain-neo4j
+langgraph
+langchain
+langchain-groq
+langsmith
+sentence-transformers
+fastapi 
+uvicorn
+streamlit
